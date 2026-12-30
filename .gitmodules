@@ -1,0 +1,120 @@
+[submodule "submodules/ChaosAnalyzers"]
+	path = submodules/ChaosAnalyzers
+	url = ../../ChaosFramework/ChaosAnalyzers.git
+[submodule "submodules/ChaosAnalyzers.ClassIntegrity"]
+	path = submodules/ChaosAnalyzers.ClassIntegrity
+	url = ../../ChaosFramework/ChaosAnalyzers.ClassIntegrity.git
+[submodule "submodules/ChaosAnalyzers.ClassIntegrity.Types"]
+	path = submodules/ChaosAnalyzers.ClassIntegrity.Types
+	url = ../../ChaosFramework/ChaosAnalyzers.ClassIntegrity.Types.git
+[submodule "submodules/ChaosAnalyzers.CleanCode"]
+	path = submodules/ChaosAnalyzers.CleanCode
+	url = ../../ChaosFramework/ChaosAnalyzers.CleanCode.git
+[submodule "submodules/ChaosBuild.CodeFormatter"]
+	path = submodules/ChaosBuild.CodeFormatter
+	url = ../../ChaosFramework/ChaosBuild.CodeFormatter.git
+[submodule "submodules/ChaosBuild.CodeFormatter.Tasks"]
+	path = submodules/ChaosBuild.CodeFormatter.Tasks
+	url = ../../ChaosFramework/ChaosBuild.CodeFormatter.Tasks.git
+[submodule "submodules/ChaosBuild.Solution"]
+	path = submodules/ChaosBuild.Solution
+	url = ../../ChaosFramework/ChaosBuild.Solution.git
+[submodule "submodules/ChaosBuild.Util"]
+	path = submodules/ChaosBuild.Util
+	url = ../../ChaosFramework/ChaosBuild.Util.git
+[submodule "submodules/ChaosFrameworkBuild.ArchiveCreator"]
+	path = submodules/ChaosFrameworkBuild.ArchiveCreator
+	url = ../../ChaosFramework/ChaosFrameworkBuild.ArchiveCreator.git
+[submodule "submodules/ChaosFramework.Collections"]
+	path = submodules/ChaosFramework.Collections
+	url = ../../ChaosFramework/ChaosFramework.Collections.git
+[submodule "submodules/ChaosFramework.Components"]
+	path = submodules/ChaosFramework.Components
+	url = ../../ChaosFramework/ChaosFramework.Components.git
+[submodule "submodules/ChaosFramework.Core"]
+	path = submodules/ChaosFramework.Core
+	url = ../../ChaosFramework/ChaosFramework.Core.git
+[submodule "submodules/ChaosFramework.Graphics"]
+	path = submodules/ChaosFramework.Graphics
+	url = ../../ChaosFramework/ChaosFramework.Graphics.git
+[submodule "submodules/ChaosFramework.Graphics.OpenGL"]
+	path = submodules/ChaosFramework.Graphics.OpenGL
+	url = ../../ChaosFramework/ChaosFramework.Graphics.OpenGL.git
+[submodule "submodules/ChaosFramework.Input"]
+	path = submodules/ChaosFramework.Input
+	url = ../../ChaosFramework/ChaosFramework.Input.git
+[submodule "submodules/ChaosFramework.Input.OpenTK"]
+	path = submodules/ChaosFramework.Input.OpenTK
+	url = ../../ChaosFramework/ChaosFramework.Input.OpenTK.git
+[submodule "submodules/ChaosFramework.Input.RawInput"]
+	path = submodules/ChaosFramework.Input.RawInput
+	url = ../../ChaosFramework/ChaosFramework.Input.RawInput.git
+[submodule "submodules/ChaosFramework.Input.RawInput.Sharp"]
+	path = submodules/ChaosFramework.Input.RawInput.Sharp
+	url = ../../ChaosFramework/ChaosFramework.Input.RawInput.Sharp.git
+[submodule "submodules/ChaosFramework.IO"]
+	path = submodules/ChaosFramework.IO
+	url = ../../ChaosFramework/ChaosFramework.IO.git
+[submodule "submodules/ChaosFramework.Math"]
+	path = submodules/ChaosFramework.Math
+	url = ../../ChaosFramework/ChaosFramework.Math.git
+[submodule "submodules/ChaosFramework.Menu.OpenGL"]
+	path = submodules/ChaosFramework.Menu.OpenGL
+	url = ../../ChaosFramework/ChaosFramework.Menu.OpenGL.git
+[submodule "submodules/ChaosFramework.Physics"]
+	path = submodules/ChaosFramework.Physics
+	url = ../../ChaosFramework/ChaosFramework.Physics.git
+[submodule "submodules/ChaosFramework.Physics.OpenGL"]
+	path = submodules/ChaosFramework.Physics.OpenGL
+	url = ../../ChaosFramework/ChaosFramework.Physics.OpenGL.git
+[submodule "submodules/ChaosFramework.Platform"]
+	path = submodules/ChaosFramework.Platform
+	url = ../../ChaosFramework/ChaosFramework.Platform.git
+[submodule "submodules/ChaosFramework.Platform.Glfw"]
+	path = submodules/ChaosFramework.Platform.Glfw
+	url = ../../ChaosFramework/ChaosFramework.Platform.Glfw.git
+[submodule "submodules/ChaosFramework.Platform.WinForms"]
+	path = submodules/ChaosFramework.Platform.WinForms
+	url = ../../ChaosFramework/ChaosFramework.Platform.WinForms.git
+[submodule "submodules/ChaosFramework.Scripting.Lua"]
+	path = submodules/ChaosFramework.Scripting.Lua
+	url = ../../ChaosFramework/ChaosFramework.Scripting.Lua.git
+[submodule "submodules/ChaosFramework.Scripting.Lua.NLua"]
+	path = submodules/ChaosFramework.Scripting.Lua.NLua
+	url = ../../ChaosFramework/ChaosFramework.Scripting.Lua.NLua.git
+[submodule "submodules/ChaosFramework.Shapes"]
+	path = submodules/ChaosFramework.Shapes
+	url = ../../ChaosFramework/ChaosFramework.Shapes.git
+[submodule "submodules/ChaosFramework.Sound"]
+	path = submodules/ChaosFramework.Sound
+	url = ../../ChaosFramework/ChaosFramework.Sound.git
+[submodule "submodules/ChaosFramework.Sound.OpenAL"]
+	path = submodules/ChaosFramework.Sound.OpenAL
+	url = ../../ChaosFramework/ChaosFramework.Sound.OpenAL.git
+[submodule "submodules/ChaosFramework.Video.Vlc"]
+	path = submodules/ChaosFramework.Video.Vlc
+	url = ../../ChaosFramework/ChaosFramework.Video.Vlc/
+[submodule "submodules/ChaosPresets.References"]
+	path = submodules/ChaosPresets.References
+	url = ../../ChaosFramework/ChaosPresets.References.git
+[submodule "submodules/ChaosPresets.Targets"]
+	path = submodules/ChaosPresets.Targets
+	url = ../../ChaosFramework/ChaosPresets.Targets.git
+[submodule "submodules/ChaosUtil.Debug"]
+	path = submodules/ChaosUtil.Debug
+	url = ../../ChaosFramework/ChaosUtil.Debug.git
+[submodule "submodules/ChaosUtil.Platform"]
+	path = submodules/ChaosUtil.Platform
+	url = ../../ChaosFramework/ChaosUtil.Platform.git
+[submodule "submodules/ChaosUtil.Platform.Windows"]
+	path = submodules/ChaosUtil.Platform.Windows
+	url = ../../ChaosFramework/ChaosUtil.Platform.Windows.git
+[submodule "submodules/ChaosUtil.Primitives"]
+	path = submodules/ChaosUtil.Primitives
+	url = ../../ChaosFramework/ChaosUtil.Primitives.git
+[submodule "submodules/ChaosUtil.Reflection"]
+	path = submodules/ChaosUtil.Reflection
+	url = ../../ChaosFramework/ChaosUtil.Reflection.git
+[submodule "submodules/ChaosUtil.Serialization"]
+	path = submodules/ChaosUtil.Serialization
+	url = ../../ChaosFramework/ChaosUtil.Serialization.git
