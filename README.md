@@ -19,7 +19,7 @@ There are basically no limits to your creativity.
 
 ## Items
 The game features over 50 unique items that can greatly impact gameplay.  
-The effects range from explosions and fire to controlling an enemie's block or even creating life.  
+The effects range from explosions and fire to controlling an enemy's block or even creating life.  
 An extensive list with tutorials can be found in-game, explaining each item in detail, complete with a demonstration video.  
 Items are added via scripts. For instance, the default mode adds items as a reward for erasing a line.  
 
@@ -79,29 +79,29 @@ When currently not playing, you can drag and drop the fields around using the bl
 | ![scripting][imgTutorialScripting]        | This page serves as a scripting tutorial and documentation. You can view all available types and events, as well as browse some examples. |
 
 
-[imgMainMenu]:                 https://github.com/ChaosTechnology/ChaosBricks/blob/main/Images/MainMenu.png
-[imgSessionRoom]:              https://github.com/ChaosTechnology/ChaosBricks/blob/main/Images/Session%20-%20Buttons.png
-[imgTeamManager]:              https://github.com/ChaosTechnology/ChaosBricks/blob/main/Images/TeamManager.png
-[imgTeamManagerFields]:        https://github.com/ChaosTechnology/ChaosBricks/blob/main/Images/TeamManager%20-%20Gameplay.png
-[imgGameModeBlocksets]:        https://github.com/ChaosTechnology/ChaosBricks/blob/main/Images/GameMode%20-%20Blocksets.png
-[imgGameModeDescription]:      https://github.com/ChaosTechnology/ChaosBricks/blob/main/Images/GameMode%20-%20Description.png
-[imgGameModeGeneral]:          https://github.com/ChaosTechnology/ChaosBricks/blob/main/Images/GameMode%20-%20General.png
-[imgGameModeItems]:            https://github.com/ChaosTechnology/ChaosBricks/blob/main/Images/GameMode%20-%20Items.png
-[imgGameModeItemSetting]:      https://github.com/ChaosTechnology/ChaosBricks/blob/main/Images/GameMode%20-%20ItemSetting.png
-[imgGameModeItemTutorial]:     https://github.com/ChaosTechnology/ChaosBricks/blob/main/Images/GameMode%20-%20ItemTutorial.png
-[imgGameModeScoring]:          https://github.com/ChaosTechnology/ChaosBricks/blob/main/Images/GameMode%20-%20Scoring.png
-[imgGameModeScripting]:        https://github.com/ChaosTechnology/ChaosBricks/blob/main/Images/GameMode%20-%20Scripting.png
-[imgSettings]:                 https://github.com/ChaosTechnology/ChaosBricks/blob/main/Images/Settings.png
-[imgTutorialGeneral]:          https://github.com/ChaosTechnology/ChaosBricks/blob/main/Images/Tutorial%20-%20Main.png
-[imgTutorialItems]:            https://github.com/ChaosTechnology/ChaosBricks/blob/main/Images/Tutorial%20-%20Items.png
-[imgTutorialScripting]:        https://github.com/ChaosTechnology/ChaosBricks/blob/main/Images/Tutorial%20-%20Scripting.png
-[imgSessionExit]:              https://github.com/ChaosTechnology/ChaosBricks/blob/main/Images/Session%20Buttons/exit.png
-[imgSessionGamemode]:          https://github.com/ChaosTechnology/ChaosBricks/blob/main/Images/Session%20Buttons/gamemode.png
-[imgSessionMultiScreen]:       https://github.com/ChaosTechnology/ChaosBricks/blob/main/Images/Session%20Buttons/multiscreen.png
-[imgSessionAddPlayer]:         https://github.com/ChaosTechnology/ChaosBricks/blob/main/Images/Session%20Buttons/new%20player.png
-[imgSessionSettings]:          https://github.com/ChaosTechnology/ChaosBricks/blob/main/Images/Session%20Buttons/settings.png
-[imgSessionTeamMgr]:           https://github.com/ChaosTechnology/ChaosBricks/blob/main/Images/Session%20Buttons/team.png
-[imgSessionTutorial]:          https://github.com/ChaosTechnology/ChaosBricks/blob/main/Images/Session%20Buttons/tutorial.png
-[imgGameplay1]:                https://github.com/ChaosTechnology/ChaosBricks/blob/main/Images/Gameplay%20-%20Chicken.png
-[imgGameplay2]:                https://github.com/ChaosTechnology/ChaosBricks/blob/main/Images/Gameplay%20-%20Burn.png
-[imgGameplay3]:                https://github.com/ChaosTechnology/ChaosBricks/blob/main/Images/Gameplay%20-%20Darkness.png
+[imgMainMenu]:                 ./.github/Images/MainMenu.png
+[imgSessionRoom]:              ./.github/Images/Session%20-%20Buttons.png
+[imgTeamManager]:              ./.github/Images/TeamManager.png
+[imgTeamManagerFields]:        ./.github/Images/TeamManager%20-%20Gameplay.png
+[imgGameModeBlocksets]:        ./.github/Images/GameMode%20-%20Blocksets.png
+[imgGameModeDescription]:      ./.github/Images/GameMode%20-%20Description.png
+[imgGameModeGeneral]:          ./.github/Images/GameMode%20-%20General.png
+[imgGameModeItems]:            ./.github/Images/GameMode%20-%20Items.png
+[imgGameModeItemSetting]:      ./.github/Images/GameMode%20-%20ItemSetting.png
+[imgGameModeItemTutorial]:     ./.github/Images/GameMode%20-%20ItemTutorial.png
+[imgGameModeScoring]:          ./.github/Images/GameMode%20-%20Scoring.png
+[imgGameModeScripting]:        ./.github/Images/GameMode%20-%20Scripting.png
+[imgSettings]:                 ./.github/Images/Settings.png
+[imgTutorialGeneral]:          ./.github/Images/Tutorial%20-%20Main.png
+[imgTutorialItems]:            ./.github/Images/Tutorial%20-%20Items.png
+[imgTutorialScripting]:        ./.github/Images/Tutorial%20-%20Scripting.png
+[imgSessionExit]:              ./.github/Images/Session%20Buttons/exit.png
+[imgSessionGamemode]:          ./.github/Images/Session%20Buttons/gamemode.png
+[imgSessionMultiScreen]:       ./.github/Images/Session%20Buttons/multiscreen.png
+[imgSessionAddPlayer]:         ./.github/Images/Session%20Buttons/new%20player.png
+[imgSessionSettings]:          ./.github/Images/Session%20Buttons/settings.png
+[imgSessionTeamMgr]:           ./.github/Images/Session%20Buttons/team.png
+[imgSessionTutorial]:          ./.github/Images/Session%20Buttons/tutorial.png
+[imgGameplay1]:                ./.github/Images/Gameplay%20-%20Chicken.png
+[imgGameplay2]:                ./.github/Images/Gameplay%20-%20Burn.png
+[imgGameplay3]:                ./.github/Images/Gameplay%20-%20Darkness.png
