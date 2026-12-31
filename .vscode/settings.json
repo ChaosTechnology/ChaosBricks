@@ -1,4 +1,5 @@
 {
+    "dotnet.defaultSolution": "ChaosBricks.sln",
     "terminal.integrated.env.linux": {
         "SolutionDir": "${workspaceFolder}/"
     },
