@@ -91,9 +91,9 @@
 [submodule "submodules/ChaosFramework.Sound.OpenAL"]
 	path = submodules/ChaosFramework.Sound.OpenAL
 	url = ../../ChaosFramework/ChaosFramework.Sound.OpenAL.git
-[submodule "submodules/ChaosFramework.Video.Vlc"]
-	path = submodules/ChaosFramework.Video.Vlc
-	url = ../../ChaosFramework/ChaosFramework.Video.Vlc/
+[submodule "submodules/ChaosFramework.Video.VLC"]
+	path = submodules/ChaosFramework.Video.VLC
+	url = ../../ChaosFramework/ChaosFramework.Video.VLC.git
 [submodule "submodules/ChaosPresets.References"]
 	path = submodules/ChaosPresets.References
 	url = ../../ChaosFramework/ChaosPresets.References.git
