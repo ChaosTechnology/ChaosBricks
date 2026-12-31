@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Project Metadata -->
+  <PropertyGroup>
+    <ProjectGuid>{FBEC8BDE-3B2F-4029-B3C9-8D7F8C5C0F8A}</ProjectGuid>
+    <RootNamespace>ChaosBricks</RootNamespace>
+    <AssemblyName>ChaosBricks</AssemblyName>
+    <ApplicationIcon>Resources/icon.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <!-- Properties -->
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.Targets/Properties/Common.targets" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.Targets/Properties/OutputType/Executable.targets" />
+
+  <!-- Included Files -->
+  <ItemGroup>
+    <Compile Include="source/**/*.cs" />
+    <None Include="License/**/*.txt" />
+    <None Include="Assets/**/*.*" Exclude="**/*.ini;**/*.db">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+  <!-- References -->
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosUtil.Platform.targets" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosUtil.Platform.Windows.targets" Condition="'$(OS)'=='Windows'" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosUtil.Primitives.targets" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosUtil.Reflection.targets" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosUtil.Serialization.targets" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosFramework.Collections.targets" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosFramework.Components.targets" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosFramework.Core.targets" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosFramework.Graphics.targets" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosFramework.Graphics.OpenGL.targets" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosFramework.Input.targets" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosFramework.Input.OpenTK.targets" Condition="'$(OS)'!='Windows'" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosFramework.Input.RawInput.targets" Condition="'$(OS)'=='Windows'" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosFramework.Math.targets" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosFramework.Menu.OpenGL.targets" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosFramework.Platform.targets" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosFramework.Platform.Glfw.targets" Condition="'$(OS)'!='Windows'" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosFramework.Platform.WinForms.targets" Condition="'$(OS)'=='Windows'" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosFramework.IO.targets" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosFramework.Physics.targets" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosFramework.Physics.OpenGL.targets" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosFramework.Scripting.Lua.targets" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosFramework.Scripting.Lua.NLua.targets" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosFramework.Shapes.targets" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosFramework.Video.VLC.targets" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosFramework.Sound.targets" />
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosFramework.Sound.OpenAL.targets" />
+
+  <Import Project="$(SolutionDir)/submodules/ChaosFramework.Video.VLC/targets/StripVLC.targets" Condition="'$(OS)'=='Windows'" />
+  <Import Project="$(SolutionDir)/submodules/ChaosFramework.Scrypting.Lua/targets/StripLua.targets" Condition="'$(OS)'=='Windows'" />
+
+  <ItemGroup>
+    <PackageReference Include="System.Resources.Extensions" Version="9.0.0" />
+    <PackageReference Include="VideoLAN.LibVLC.Windows" Version="3.0.6" Condition="'$(OS)'=='Windows'" />
+  </ItemGroup>
+
+  <UsingTask
+    TaskName="ChaosArchive"
+    AssemblyFile="$(SolutionDir)submodules/ChaosFrameworkBuild.ArchiveCreator/build/bin/AnyCPU/Debug/netstandard2.0/ChaosFrameworkBuild.ArchiveCreator.dll"
+    />
+  <UsingTask
+    TaskName="NormalizeResX"
+    AssemblyFile="$(SolutionDir)submodules/ChaosBuild.CodeFormatter.Tasks/build/bin/ChaosBuild.CodeFormatter.Tasks.dll"
+    />
+
+  <Target
+    Name="CreateArchive"
+    BeforeTargets="BeforeBuild"
+    >
+    <ChaosArchive
+      SourceFolder="assets"
+      TargetFile="assets.cha"
+      OutputPath="$(OutputPath)"
+      IntermediateOutputPath="$(IntermediateOutputPath)"
+      />
+  </Target>
+
+  <Target
+    Name="NormalizeResources"
+    BeforeTargets="BeforeBuild"
+    >
+    <PropertyGroup>
+      <ResXName>Resources</ResXName>
+      <ResXIn>Properties/$(ResXName).resx</ResXIn>
+      <ResXOut>$(IntermediateOutputPath)$(ResXName).resx</ResXOut>
+      <ResourceDesigner>$(IntermediateOutputPath)Resources.Designer.cs</ResourceDesigner>
+    </PropertyGroup>
+    <NormalizeResX
+      ProjectDir="$(ProjectDir)"
+      ResXIn="$(ResXIn)"
+      ResXOut="$(ResXOut)"
+      />
+    <ItemGroup>
+      <EmbeddedResource Include="$(ResXOut)">
+        <Generator>ResXFileCodeGenerator</Generator>
+        <StronglyTypedFileName>$(ResourceDesigner)</StronglyTypedFileName>
+        <StronglyTypedLanguage>CSharp</StronglyTypedLanguage>
+        <StronglyTypedNamespace>$(RootNamespace).Properties</StronglyTypedNamespace>
+        <StronglyTypedClassName>Resources</StronglyTypedClassName>
+        <LogicalName>$(RootNamespace).Properties.Resources.resources</LogicalName>
+      </EmbeddedResource>
+      <Compile Include="$(ResourceDesigner)"/>
+    </ItemGroup>
+  </Target>
+</Project>
