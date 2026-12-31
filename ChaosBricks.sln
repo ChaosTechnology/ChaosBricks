@@ -59,7 +59,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChaosFramework.Sound", "sub
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChaosFramework.Sound.OpenAL", "submodules\ChaosFramework.Sound.OpenAL\ChaosFramework.Sound.OpenAL.csproj", "{9921CBB7-674B-4162-AED3-AC8A16E580E5}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChaosFramework.Video.VLC", "submodules\ChaosFramework.Video.Vlc\ChaosFramework.Video.VLC.csproj", "{A9E16032-2423-4445-8C85-7909860B205E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChaosFramework.Video.VLC", "submodules\ChaosFramework.Video.VLC\ChaosFramework.Video.VLC.csproj", "{A9E16032-2423-4445-8C85-7909860B205E}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChaosUtil.Platform", "submodules\ChaosUtil.Platform\ChaosUtil.Platform.csproj", "{B6470CE7-0195-4EEF-80AF-ACD43AA1FCF2}"
 EndProject
